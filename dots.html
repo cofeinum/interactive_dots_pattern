@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive dot pattern</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      background-color: #ffffff; /* Цвет фона страницы */
+      box-sizing: border-box;
+      cursor: crosshair;
+    }
+    body {
+      background: #fff;
+      position: relative;
+      min-height: 100vh;
+      margin: 0;
+      padding: 120px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 38px;
+    }
+    div {
+      background: rgba(255,255,255,.85);
+      max-width: 480px;
+      width: 100%;
+      font-size: 16px;
+      line-height: 1.4;
+      font-family: Arial, serif;
+      position: relative;
+      z-index: 1;
+      margin: 0 auto;
+      padding: 30px;
+      color: #333;
+      box-shadow: 0 0 5px 7px rgba(255, 255, 255, .8);
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <p>Далеко-далеко за словесными горами в стране гласных...</p>
+  </div>
+  <div>
+    <p>Вдали от всех живут они в буквенных домах на берегу...</p>
+  </div>
+
+  <script src="interactive-dots-pattern.js"></script>
+</body>
+</html>
